@@ -1,5 +1,12 @@
 [
   {
+    "title": "Access Keys",
+    "href": "https://github.com/mnaoumov/obsidian-access-keys",
+    "group": "plugins",
+    "role": "Author",
+    "description": "Activates buttons, toggles, dropdowns and fields with Alt+letter access keys, in modals, menus and the workspace."
+  },
+  {
     "title": "Address Map Links",
     "href": "https://github.com/mnaoumov/obsidian-address-map-links",
     "group": "plugins",
