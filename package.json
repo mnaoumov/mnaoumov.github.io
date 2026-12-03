@@ -16,6 +16,7 @@
     "preview": "jiti scripts/preview.ts",
     "sync": "jiti scripts/sync.ts",
     "sync:posts": "jiti scripts/sync-posts.ts",
+    "test:digest": "jiti scripts/read-posts.test.ts",
     "test:hooks": "jiti scripts/pre-push.test.ts"
   },
   "overrides": {
