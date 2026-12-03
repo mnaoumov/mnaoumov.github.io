@@ -2,6 +2,7 @@ import { defineCollection } from "astro:content";
 import { glob } from "astro/loaders";
 import { z } from "astro/zod";
 import { SITE } from "@/config";
+import { resolveTags } from "@/utils/resolveTags";
 
 export const BLOG_PATH = "src/data/blog";
 
@@ -31,9 +32,7 @@ const blog = defineCollection({
       .transform(data => ({
         ...data,
         pubDatetime: data.pubDatetime ?? new Date(0),
-        tags: data.keywords?.length
-          ? data.keywords.map(link => link.replace(/^\[([^\]]+)\].*$/, "$1"))
-          : data.tags,
+        tags: resolveTags(data.keywords, data.tags),
       })),
 });
 

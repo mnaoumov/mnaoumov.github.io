@@ -45,6 +45,9 @@ jobs:
       - name: Test push hook
         run: npm run test:hooks
 
+      - name: Test digest post reading
+        run: npm run test:digest
+
       - name: Check formatting
         run: npm run format:check
 

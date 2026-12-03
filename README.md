@@ -12,7 +12,7 @@ Built with [Astro](https://astro.build/) and [AstroPaper](https://github.com/sat
 2. Review the generated changes, stage the intended files and commit them.
 3. Run `git push`. The pre-push hook validates the site with `npm run build`. It does not sync posts, change tracked content or create commits, so the commit selected by Git is the one pushed. Ordinary pushes do not require the vault.
 
-`npm run sync:posts` copies posts only. `npm run test:hooks` checks the pre-push validation contract without building the site.
+`npm run sync:posts` copies posts only. `npm run test:hooks` checks the pre-push validation contract without building the site, and `npm run test:digest` checks how the digest worksheet reads posts.
 
 ## Project list
 
