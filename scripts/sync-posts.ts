@@ -1,7 +1,7 @@
 import { cpSync, existsSync, rmSync } from "node:fs";
 import { resolve } from "node:path";
 
-const SOURCE = "F:/Obsidian/Content/Misha/Blog/mnaoumov.dev/Posts";
+const SOURCE = "F:/@estate/vault/Content/Misha/Blog/mnaoumov.dev/Posts";
 const TARGET = resolve(import.meta.dirname, "..", "src", "data", "blog");
 
 function main(): void {
