@@ -324,8 +324,8 @@
     "description": "Make every tag a note: tag a note by linking it, with a tag hierarchy, a tag tree with counts, subtree search and a migration from existing tags."
   },
   {
-    "title": "Vault Problems",
-    "href": "https://github.com/mnaoumov/obsidian-vault-problems",
+    "title": "Vault Caretaker",
+    "href": "https://github.com/mnaoumov/obsidian-vault-caretaker",
     "group": "plugins",
     "role": "Author",
     "description": "Catches a broken link or a broken frontmatter the moment it breaks, fixes what is unambiguous, and lists every vault problem in one view with quick fixes."
