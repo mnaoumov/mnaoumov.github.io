@@ -14,6 +14,8 @@ Built with [Astro](https://astro.build/) and [AstroPaper](https://github.com/sat
 
 `npm run sync:posts` copies posts only. `npm run test:hooks` checks the pre-push validation contract without building the site, and `npm run test:digest` checks how the digest worksheet reads posts.
 
+`npm run check:dependencies` fails on an npm audit advisory or an npm install warning. Fix an advisory with `npm update <package>` or an `overrides` entry. Only when no patched release exists, add an exception to `dependency-check-exceptions.json`. Install scripts run only for packages approved in `allowScripts` in `package.json`: esbuild and dprint are denied, because they run from their prebuilt platform packages.
+
 ## Project list
 
 The home page's project list collects itself at build time (`src/utils/getProjects.ts`):
