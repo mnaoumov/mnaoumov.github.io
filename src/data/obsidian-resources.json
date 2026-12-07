@@ -281,6 +281,13 @@
     "description": "Keeps the formatting of your YAML front matter - comments, quoting, blank lines, indentation and inline lists - when any plugin edits a property."
   },
   {
+    "title": "Readable Values",
+    "href": "https://github.com/mnaoumov/obsidian-readable-values",
+    "group": "plugins",
+    "role": "Author",
+    "description": "Shows numbers with digit grouping and adds a copy-raw button to formatted ones, while the note and every copy keep the raw value."
+  },
+  {
     "title": "Refresh Any View",
     "href": "https://github.com/mnaoumov/obsidian-refresh-any-view",
     "group": "plugins",
