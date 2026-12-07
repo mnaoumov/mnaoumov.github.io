@@ -39,6 +39,9 @@ jobs:
           restore-keys: |
             astro-build-
 
+      - name: Check dependencies
+        run: npm run check:dependencies
+
       - name: Lint
         run: npm run lint
 
