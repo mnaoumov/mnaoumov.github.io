@@ -28,6 +28,13 @@
     "description": "Enhances the Excluded files setting bringing gitignore syntax."
   },
   {
+    "title": "Advanced Link Format",
+    "href": "https://github.com/mnaoumov/obsidian-better-markdown-links",
+    "group": "plugins",
+    "role": "Author",
+    "description": "Formats new and existing links: angle brackets, relative paths with ./, Markdown style, link text from a title property. Converts links in bulk, demotes embeds to links, and resolves links strictly or by GitHub heading anchors."
+  },
+  {
     "title": "Advanced Markdown Export",
     "href": "https://github.com/mnaoumov/obsidian-advanced-markdown-export",
     "group": "plugins",
@@ -96,13 +103,6 @@
     "group": "plugins",
     "role": "Author",
     "description": "Adds an Auto row height to Bases table views, so each row grows to fit its content like a Markdown table."
-  },
-  {
-    "title": "Better Markdown Links",
-    "href": "https://github.com/mnaoumov/obsidian-better-markdown-links",
-    "group": "plugins",
-    "role": "Author",
-    "description": "Adds support for angle bracket links, manages relative links properly, converts links in bulk, and demotes embeds to plain links."
   },
   {
     "title": "CodeScript Toolkit",
