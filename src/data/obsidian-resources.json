@@ -35,7 +35,7 @@
     "description": "Formats new and existing links: angle brackets, relative paths with ./, Markdown style, link text from a title property. Converts links in bulk, demotes embeds to links, and resolves links strictly or by GitHub heading anchors."
   },
   {
-    "title": "Advanced Markdown Export",
+    "title": "Advanced Export",
     "href": "https://github.com/mnaoumov/obsidian-advanced-markdown-export",
     "group": "plugins",
     "role": "Author",
