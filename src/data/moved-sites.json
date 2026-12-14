@@ -33,5 +33,20 @@
       "vault/example/b/",
       "vault/example/c/"
     ]
+  },
+  {
+    "from": "obsidian-edit-link-alias",
+    "to": "obsidian-link-editor",
+    "paths": [
+      "",
+      "guides/alt-click-a-link-to-edit-it/",
+      "guides/demo-vault/",
+      "guides/edit-link-alias/",
+      "guides/edit-link-url-and-alias/",
+      "guides/external-links/",
+      "guides/first-target/",
+      "guides/frontmatter-links/",
+      "guides/second-target/"
+    ]
   }
 ]
