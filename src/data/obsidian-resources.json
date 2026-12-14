@@ -127,13 +127,6 @@
     "description": "Customize attachment location with variables({{noteFileName}}, {{date:format}}, etc) like typora."
   },
   {
-    "title": "Edit Link Alias",
-    "href": "https://github.com/mnaoumov/obsidian-edit-link-alias",
-    "group": "plugins",
-    "role": "Author",
-    "description": "Adds edit link alias command."
-  },
-  {
     "title": "Email to Vault",
     "href": "https://github.com/mnaoumov/obsidian-email-to-vault",
     "group": "plugins",
@@ -230,6 +223,13 @@
     "group": "plugins",
     "role": "Author",
     "description": "Label your links: give each link a relation, show the inverse relation from the other end, and browse every relation of a note in one pane."
+  },
+  {
+    "title": "Link Editor",
+    "href": "https://github.com/mnaoumov/obsidian-link-editor",
+    "group": "plugins",
+    "role": "Author",
+    "description": "Edit a link's display text and target in one pop-up, from a command, the context menu or Alt+click, in notes, properties and Bases."
   },
   {
     "title": "Link Picker",
