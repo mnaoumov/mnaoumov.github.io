@@ -29,14 +29,14 @@
   },
   {
     "title": "Advanced Link Format",
-    "href": "https://github.com/mnaoumov/obsidian-better-markdown-links",
+    "href": "https://github.com/mnaoumov/obsidian-advanced-link-format",
     "group": "plugins",
     "role": "Author",
     "description": "Formats new and existing links: angle brackets, relative paths with ./, Markdown style, link text from a title property. Converts links in bulk, demotes embeds to links, and resolves links strictly or by GitHub heading anchors."
   },
   {
     "title": "Advanced Export",
-    "href": "https://github.com/mnaoumov/obsidian-advanced-markdown-export",
+    "href": "https://github.com/mnaoumov/obsidian-advanced-export",
     "group": "plugins",
     "role": "Author",
     "description": "Export notes with their attachments and linked notes, picked in a dependency tree."

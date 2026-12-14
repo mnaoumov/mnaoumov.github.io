@@ -1,0 +1,39 @@
+---
+// Redirect pages for project sites whose repository was renamed. GitHub
+// redirects a renamed repository, but not its Pages site: the old
+// https://mnaoumov.dev/<old repo>/... paths fall through to this user site,
+// which answers each known old page with a redirect to the same page under the
+// new repository name. Any other old path is mapped by the 404 page.
+import type { GetStaticPaths } from "astro";
+import { SITE } from "@/config";
+import movedSites from "@/data/moved-sites.json";
+
+export const getStaticPaths = (() =>
+  movedSites.flatMap(site =>
+    site.paths.map(path => ({
+      params: { from: site.from, path: path.replace(/\/$/, "") || undefined },
+      props: { target: new URL(`${site.to}/${path}`, SITE.website).href },
+    }))
+  )) satisfies GetStaticPaths;
+
+const { target } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Moved to {target}</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={target} />
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+    <script is:inline define:vars={{ target }}>
+      location.replace(target + location.search + location.hash);
+    </script>
+  </head>
+  <body>
+    <p>
+      This page moved to <a href={target}>{target}</a>.
+    </p>
+  </body>
+</html>
