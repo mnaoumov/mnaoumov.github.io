@@ -1,0 +1,37 @@
+[
+  {
+    "from": "obsidian-better-markdown-links",
+    "to": "obsidian-advanced-link-format",
+    "paths": [
+      "",
+      "guides/angle-bracket-links/",
+      "guides/convert-links/",
+      "guides/demo-vault/",
+      "guides/demote-embeds/",
+      "guides/github-heading-anchors/",
+      "guides/link-titles/",
+      "guides/relative-links/",
+      "guides/settings/",
+      "vault/materials/angle-bracket-links/a-folder-with-spaces/note-with-spaces/",
+      "vault/materials/github-heading-anchors/guide/",
+      "vault/materials/link-titles/recipes/recipes/",
+      "vault/materials/link-titles/release-notes-2026-12/",
+      "vault/materials/relative-links/targets/nested-folder/deep-note/",
+      "vault/materials/relative-links/targets/simple-note/"
+    ]
+  },
+  {
+    "from": "obsidian-advanced-markdown-export",
+    "to": "obsidian-advanced-export",
+    "paths": [
+      "",
+      "guides/demo-vault/",
+      "guides/example-graph/",
+      "guides/exporting/",
+      "guides/settings/",
+      "vault/example/a/",
+      "vault/example/b/",
+      "vault/example/c/"
+    ]
+  }
+]

@@ -4,7 +4,25 @@ import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import LinkButton from "@/components/LinkButton.astro";
 import { SITE } from "@/config";
+import movedSites from "@/data/moved-sites.json";
+
+// An old path of a renamed repository's site that has no redirect page of its
+// own still lands on the same path under the new name.
+const moves = movedSites.map(({ from, to }) => ({ from, to }));
 ---
+
+<script is:inline define:vars={{ moves }}>
+  for (const { from, to } of moves) {
+    const prefix = `/${from}`;
+    const path = location.pathname;
+    if (path === prefix || path.startsWith(`${prefix}/`)) {
+      location.replace(
+        `/${to}${path.slice(prefix.length)}${location.search}${location.hash}`
+      );
+      break;
+    }
+  }
+</script>
 
 <Layout title={`404 Not Found | ${SITE.title}`}>
   <Header />

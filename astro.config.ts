@@ -13,6 +13,7 @@ import {
 } from "@shikijs/transformers";
 import { transformerFileName } from "./src/utils/transformers/fileName";
 import { SITE } from "./src/config";
+import movedSites from "./src/data/moved-sites.json";
 import { rehypeObsidianHeadings } from "./rehype-obsidian-headings.ts";
 import { remarkObsidianCallouts } from "./remark-obsidian-callouts.ts";
 import { remarkStripBackmatter } from "./remark-strip-backmatter.ts";
@@ -23,7 +24,12 @@ export default defineConfig({
   site: SITE.website,
   integrations: [
     sitemap({
-      filter: page => SITE.showArchives || !page.endsWith("/archives"),
+      filter: page =>
+        (SITE.showArchives || !page.endsWith("/archives")) &&
+        // Redirect pages of renamed repositories' sites are not content.
+        !movedSites.some(({ from }) =>
+          page.startsWith(`${SITE.website}${from}/`)
+        ),
     }),
   ],
   markdown: {
