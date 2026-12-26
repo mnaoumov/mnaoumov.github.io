@@ -10,6 +10,20 @@
     "have an entry here, and every entry must correspond to a real pin; the script errors on either mismatch (rule G100)."
   ],
   "pins": {
+    "css-select": {
+      "section": "overrides",
+      "why": "Clears the six domutils advisories of 2026-12-22 (GHSA-42h4-gpjh-8xhf, GHSA-5pwf-qwq7-cwxj, GHSA-67qx-9g9r-35qr, GHSA-f3vc-4w2g-4762, GHSA-pvqx-4ghw-x6gp, GHSA-qx47-vpjg-465w; domutils <=4.0.2, patched in 4.1.0). Reached only through astro -> svgo -> css-select 6, which declares domutils ^3.2.2; css-select 7 declares domutils ^4. svgo passes css-select its own adapter, so nothing calls the isTag that domutils 4 removed. If cheerio ever enters this tree, drop this override: its cheerio-select breaks on domutils 4.",
+      "check": "node -e \"process.stdout.write(JSON.parse(require('node:fs').readFileSync('node_modules/svgo/package.json','utf8')).dependencies['css-select'])\"",
+      "expect": "^6.0.0",
+      "manualCheck": "When the svgo this tree resolves declares css-select ^7, drop the override and this entry, and re-run `npm audit` and the site build."
+    },
+    "css-what": {
+      "section": "overrides",
+      "why": "Clears GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942 and GHSA-9j36-46c5-8qff (css-what <8.1.0, patched in 8.1.0). Reached only through astro -> svgo, which declares css-what ^7.0.0, so no direct bump gets there. NEVER take the `npm audit fix --force` remedy: it downgrades astro.",
+      "check": "node -e \"process.stdout.write(JSON.parse(require('node:fs').readFileSync('node_modules/svgo/package.json','utf8')).dependencies['css-what'])\"",
+      "expect": "^7.0.0",
+      "manualCheck": "When the svgo this tree resolves declares css-what ^8.1.0 or later, drop the override and this entry, and re-run `npm audit` and the site build."
+    },
     "fflate": {
       "section": "overrides",
       "why": "GHSA-px8p-9vwx-vf98: fflate 0.7.0-0.7.4 unzipSync can loop forever on a malformed ZIP64 archive. Nothing here depends on fflate directly - satori pulls it in for font decompression and names it EXACTLY (fflate: 0.7.3), so no caret sweep can lift it, and satori@0.33.4 is its own latest release. npm audit fix would resolve it by downgrading satori to 0.32.0, which G100 forbids. The override forces a patched fflate on every copy in the tree. It is a caret rather than an exact pin so the sweep keeps floating it; the sweep took it to 0.8.x, past the 0.7 both satori and @shuding/opentype.js declare, and a full build regenerated dist/og.png through satori on 0.8.3, which is the one code path here that decompresses a font.",
