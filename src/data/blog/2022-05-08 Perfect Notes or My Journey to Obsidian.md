@@ -1,6 +1,6 @@
 ---
 description: A detailed comparison of note-taking systems over many years, explaining why Obsidian with Syncthing and a curated plugin list became the final choice.
-keywords:
+keyword:
   - "[migrated-from-wordpress](<../Tags/migrated-from-wordpress.md>)"
   - "[obsidian](<../Tags/obsidian.md>)"
   - "[note-taking](<../Tags/note-taking.md>)"
@@ -582,6 +582,7 @@ For me it looks like
 > .obsidian
 > .obsidian_mobile
 > /!Inbox/MobileVault
+> ```
 
 We will talk about `.git` later in section [8.13. Note Edit History](<#8.13. Note Edit History>)
 
@@ -912,6 +913,7 @@ The only essential for this section part is the last line, it moves cursor to th
 > #!n:
 > FormatTime, formattedTime,, "yyyy-MM-dd-HH-mm-ss"
 > Run obsidian://advanced-uri?vault=MyBigVault&filepath=!Inbox`%2FLaptop`%2F%formattedTime%.md&mode=new
+> ```
 
 This script creates a global hotkey `Win + Alt + N` which creates an Inbox note named with current timestamp and opens Obsidian on it.
 

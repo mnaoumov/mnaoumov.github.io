@@ -1,7 +1,6 @@
 ---
 description: ""
-keywords:
-  - "[migrated-from-wordpress](<../Tags/migrated-from-wordpress.md>)"
+keyword: "[migrated-from-wordpress](<../Tags/migrated-from-wordpress.md>)"
 pubDatetime: 2026-04-13
 title: Migrating blog
 mtime: 2026-04-13T21:21:24-06:00

@@ -1,6 +1,6 @@
 ---
 description: Discussion of Allman vs K&R brace styles across C#, JavaScript, CSS, and PowerShell.
-keywords:
+keyword:
   - "[migrated-from-wordpress](<../Tags/migrated-from-wordpress.md>)"
   - "[code-style](<../Tags/code-style.md>)"
   - "[csharp](<../Tags/csharp.md>)"
@@ -62,7 +62,7 @@ Test-Fixture "Test Fixture 1" `
     )
 ```
 
-but as you see it heavily uses ` (backtick) symbol.
+but as you see it heavily uses \` (backtick) symbol.
 
 Don't know maybe it is ugly?
 
