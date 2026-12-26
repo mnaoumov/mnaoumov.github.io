@@ -1,6 +1,6 @@
 ---
 description: "Visual Studio 2012 dropped .vdproj MSI setup project support; workaround options include WiX and InstallShield Limited Edition."
-keywords:
+keyword:
   - "[migrated-from-wordpress](<../Tags/migrated-from-wordpress.md>)"
   - "[visual-studio](<../Tags/visual-studio.md>)"
   - "[msi](<../Tags/msi.md>)"
@@ -11,8 +11,6 @@ ctime: 2026-04-10T08:03:36-06:00
 mtime: 2026-04-13T13:06:53-06:00
 title: "[WTF] Visual Studio 2012 not supporting MSI Setup project (.vdproj)"
 url: https://mnaoumov.wordpress.com/2012/09/26/wtf-visual-studio-2012-not-supporting-msi-setup-project-vdproj/
-aliases:
-  - "[WTF] Visual Studio 2012 not supporting MSI Setup project (.vdproj)"
 disabled rules:
   - yaml-title
 ---

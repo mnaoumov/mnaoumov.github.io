@@ -1,6 +1,6 @@
 ---
 description: "How to build a WPF GUI window in PowerShell using XAML, with a note on the STA threading requirement for PowerShell 2."
-keywords:
+keyword:
   - "[migrated-from-wordpress](<../Tags/migrated-from-wordpress.md>)"
   - "[powershell](<../Tags/powershell.md>)"
   - "[wpf](<../Tags/wpf.md>)"
@@ -11,9 +11,6 @@ ctime: 2026-04-10T08:03:36-06:00
 mtime: 2026-04-13T13:06:53-06:00
 title: "PowerShell + XAML => GUI"
 url: https://mnaoumov.wordpress.com/2012/09/20/powershell-xaml-gui/
-aliases:
-  - 2012-09-20 PowerShell XAML =_ GUI
-  - "PowerShell + XAML => GUI"
 disabled rules:
   - yaml-title
 ---

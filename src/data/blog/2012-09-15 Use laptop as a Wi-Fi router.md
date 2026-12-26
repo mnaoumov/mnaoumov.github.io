@@ -1,6 +1,6 @@
 ---
 description: "Guide to turning a Windows laptop into a Wi-Fi hotspot using netsh hosted network commands, with a Windows 8 driver fix."
-keywords:
+keyword:
   - "[migrated-from-wordpress](<../Tags/migrated-from-wordpress.md>)"
   - "[windows](<../Tags/windows.md>)"
   - "[networking](<../Tags/networking.md>)"
@@ -22,13 +22,15 @@ Almost all modern laptops (if they have 'Windows 7 compatible' label) can be use
 
 Useful commands (should be run as administrator)
 
-**Create-WiFi.cmd** ```bash
+**Create-WiFi.cmd**
 
+```bash
 netsh wlan set hostednetwork mode=allow ssid=MyConnectionName key=MyPassword
-
 ```
 
-**Start-WiFi.cmd** ```bash
+**Start-WiFi.cmd**
+
+```bash
 netsh wlan start hostednetwork
 ```
 

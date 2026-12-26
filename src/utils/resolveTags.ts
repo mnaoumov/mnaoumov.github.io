@@ -1,10 +1,11 @@
-// A post's tags: the names of its `keywords` links, or its plain `tags` when it
-// has no keywords.
+// A post's tags: the names of its `keyword` links, or its plain `tags` when it
+// has no keyword. `keyword` is a string for one tag and a list for several.
 export function resolveTags(
-  keywords: string[] | undefined,
+  keyword: string | string[] | undefined,
   tags: string[]
 ): string[] {
-  return keywords?.length
-    ? keywords.map(link => link.replace(/^\[([^\]]+)\].*$/, "$1"))
+  const links = typeof keyword === "string" ? [keyword] : keyword;
+  return links?.length
+    ? links.map(link => link.replace(/^\[([^\]]+)\].*$/, "$1"))
     : tags;
 }

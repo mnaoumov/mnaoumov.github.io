@@ -18,7 +18,7 @@ const blog = defineCollection({
         featured: z.boolean().optional(),
         draft: z.boolean().optional(),
         tags: z.array(z.string()).default(["others"]),
-        keywords: z.array(z.string()).optional(),
+        keyword: z.union([z.string(), z.array(z.string())]).optional(),
         ogImage: image().or(z.string()).optional(),
         description: z.string().default(""),
         canonicalURL: z.string().optional(),
@@ -32,7 +32,7 @@ const blog = defineCollection({
       .transform(data => ({
         ...data,
         pubDatetime: data.pubDatetime ?? new Date(0),
-        tags: resolveTags(data.keywords, data.tags),
+        tags: resolveTags(data.keyword, data.tags),
       })),
 });
 

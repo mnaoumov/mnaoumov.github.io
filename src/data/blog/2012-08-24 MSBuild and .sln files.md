@@ -1,6 +1,6 @@
 ---
 description: "Explains how to make MSBuild emit the intermediate .metaproj file when building a .sln solution by setting msbuildemitsolution=1."
-keywords:
+keyword:
   - "[migrated-from-wordpress](<../Tags/migrated-from-wordpress.md>)"
   - "[msbuild](<../Tags/msbuild.md>)"
   - "[visual-studio](<../Tags/visual-studio.md>)"
@@ -26,10 +26,10 @@ To do this you need to set environment variable
 set msbuildemitsolution=1
 ```
 
-then when you run```bash
+then when you run
 
+```bash
 MSBuild MySolution.sln
-
 ```
 
 it will create corresponding **MySolution.sln.metaproj**

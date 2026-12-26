@@ -1,6 +1,6 @@
 ---
 description: "How to enable PowerShell common parameters -Debug and -Verbose in custom scripts using CmdletBinding and DebugPreference."
-keywords:
+keyword:
   - "[migrated-from-wordpress](<../Tags/migrated-from-wordpress.md>)"
   - "[powershell](<../Tags/powershell.md>)"
   - "[debugging](<../Tags/debugging.md>)"
@@ -9,8 +9,6 @@ ctime: 2026-04-10T08:03:36-06:00
 mtime: 2026-04-13T13:06:53-06:00
 title: "[PowerShell] Built-in support for -Debug and -Verbose for your scripts"
 url: https://mnaoumov.wordpress.com/2012/09/26/powershell-built-in-support-for-debug-and-verbose-for-your-scripts/
-aliases:
-  - "[PowerShell] Built-in support for -Debug and -Verbose for your scripts"
 disabled rules:
   - yaml-title
 ---

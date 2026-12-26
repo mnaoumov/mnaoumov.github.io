@@ -42,7 +42,7 @@ export function readPosts(blogDir: string): Post[] {
       title: String(data.title ?? file.replace(/\.md$/, "")),
       url: `${SITE_URL}/posts/${toSlug(file.replace(/\.md$/, ""))}/`,
       published,
-      tags: resolveTags(toStrings(data.keywords), toStrings(data.tags)),
+      tags: resolveTags(toStrings(data.keyword), toStrings(data.tags)),
       length: match[2].trim().length,
     });
   }
@@ -59,5 +59,8 @@ function toSlug(name: string): string {
 }
 
 function toStrings(value: unknown): string[] {
+  if (typeof value === "string") {
+    return [value];
+  }
   return Array.isArray(value) ? value.map(String) : [];
 }

@@ -4,10 +4,10 @@ description: Attach VS Code to Obsidian's renderer and debug TypeScript with the
 pubDatetime: 2026-11-03T10:21:00-06:00
 ctime: 2026-11-03T10:21:00-06:00
 mtime: 2026-11-03T10:21:00-06:00
-tags:
-  - obsidian
-  - debugging
-  - typescript
+keyword:
+  - "[obsidian](<../Tags/obsidian.md>)"
+  - "[debugging](<../Tags/debugging.md>)"
+  - "[typescript](<../Tags/typescript.md>)"
 ---
 
 # Debugging Obsidian plugins in VS Code

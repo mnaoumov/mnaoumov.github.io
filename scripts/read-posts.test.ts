@@ -12,27 +12,35 @@ test("reads the tags of a post that has only a tags list", () => {
   ]);
 });
 
-test("reads the tags of a post from its keywords links", () => {
+test("reads the tag of a post from its single keyword link", () => {
+  assert.deepEqual(readTags('keyword: "[obsidian](<../Tags/obsidian.md>)"'), [
+    "obsidian",
+  ]);
+});
+
+test("reads the tags of a post from its list of keyword links", () => {
   assert.deepEqual(
-    readTags('keywords:\n  - "[obsidian](<../Tags/obsidian.md>)"'),
-    ["obsidian"]
+    readTags(
+      'keyword:\n  - "[obsidian](<../Tags/obsidian.md>)"\n  - "[debugging](<../Tags/debugging.md>)"'
+    ),
+    ["obsidian", "debugging"]
   );
 });
 
-test("prefers keywords to tags", () => {
+test("prefers keyword to tags", () => {
   assert.deepEqual(
     readTags(
-      'keywords:\n  - "[obsidian](<../Tags/obsidian.md>)"\ntags:\n  - other'
+      'keyword:\n  - "[obsidian](<../Tags/obsidian.md>)"\ntags:\n  - other'
     ),
     ["obsidian"]
   );
 });
 
-test("falls back to tags when keywords is empty", () => {
-  assert.deepEqual(readTags("keywords: []\ntags:\n  - obsidian"), ["obsidian"]);
+test("falls back to tags when keyword is empty", () => {
+  assert.deepEqual(readTags("keyword: []\ntags:\n  - obsidian"), ["obsidian"]);
 });
 
-test("reads no tags from a post without keywords and tags", () => {
+test("reads no tags from a post without keyword and tags", () => {
   assert.deepEqual(readTags("description: Nothing"), []);
 });
 

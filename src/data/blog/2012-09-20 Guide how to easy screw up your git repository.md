@@ -1,6 +1,6 @@
 ---
 description: "A real incident where a wrong-branch git reset --hard corrupted a release branch, with recovery steps for the team."
-keywords:
+keyword:
   - "[migrated-from-wordpress](<../Tags/migrated-from-wordpress.md>)"
   - "[git](<../Tags/git.md>)"
   - "[debugging](<../Tags/debugging.md>)"
@@ -87,10 +87,10 @@ Then I went to Git Extensions and checked out **release** branch
 
 But when I went to console it still showed me that I am on **master** If I would press Enter it would show me in a next prompt that I am on **release**
 
-But I did not press Enter so my prompt looked like ```bash
+But I did not press Enter so my prompt looked like
 
+```bash
 C:\Work\Code [master]> git reset --hard origin/master
-
 ```
 
 Although I was on **release**

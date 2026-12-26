@@ -1,6 +1,6 @@
 ---
 description: "Explains C# lifted operators with nullable types and a ReSharper false-positive bug when assigning nullable int to a class with implicit operator."
-keywords:
+keyword:
   - "[migrated-from-blogger](<../Tags/migrated-from-blogger.md>)"
   - "[dotnet](<../Tags/dotnet.md>)"
   - "[csharp](<../Tags/csharp.md>)"

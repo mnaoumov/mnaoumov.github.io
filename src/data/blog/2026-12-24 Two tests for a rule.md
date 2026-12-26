@@ -4,9 +4,9 @@ description: "Two questions I ask before I trust a rule of my own: what is its o
 pubDatetime: 2026-12-24T08:46:00-06:00
 ctime: 2026-12-24T02:08:30-06:00
 mtime: 2026-12-24T08:46:00-06:00
-tags:
-  - note-taking
-  - productivity
+keyword:
+  - "[note-taking](<../Tags/note-taking.md>)"
+  - "[productivity](<../Tags/productivity.md>)"
 ---
 
 # Two tests for a rule
