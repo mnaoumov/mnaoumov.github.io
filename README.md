@@ -12,7 +12,7 @@ Built with [Astro](https://astro.build/) and [AstroPaper](https://github.com/sat
 2. Review the generated changes, stage the intended files and commit them.
 3. Run `git push`. The pre-push hook validates the site with `npm run build`. It does not sync posts, change tracked content or create commits, so the commit selected by Git is the one pushed. Ordinary pushes do not require the vault.
 
-`npm run sync:posts` copies posts only. `npm run test:hooks` checks the pre-push validation contract without building the site, and `npm run test:digest` checks how the digest worksheet reads posts.
+`npm run sync:posts` copies posts only. `npm run test:hooks` checks the pre-push validation contract without building the site, `npm run test:digest` checks how the digest worksheet reads posts, and `npm run test:fetch` checks how the build retries a remote service that fails for a moment.
 
 `npm run check:dependencies` fails on an npm audit advisory or an npm install warning. Fix an advisory with `npm update <package>` or an `overrides` entry. Only when no patched release exists, add an exception to `dependency-check-exceptions.json`. Install scripts run only for packages approved in `allowScripts` in `package.json`: esbuild and dprint are denied, because they run from their prebuilt platform packages.
 

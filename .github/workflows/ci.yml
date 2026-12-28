@@ -51,6 +51,9 @@ jobs:
       - name: Test digest post reading
         run: npm run test:digest
 
+      - name: Test build fetch retry
+        run: npm run test:fetch
+
       - name: Check formatting
         run: npm run format:check
 

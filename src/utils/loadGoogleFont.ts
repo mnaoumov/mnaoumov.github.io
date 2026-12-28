@@ -1,3 +1,5 @@
+import { fetchWithRetry } from "./fetch-with-retry";
+
 async function loadGoogleFont(
   font: string,
   text: string,
@@ -6,7 +8,7 @@ async function loadGoogleFont(
   const API = `https://fonts.googleapis.com/css2?family=${font}:wght@${weight}&text=${encodeURIComponent(text)}`;
 
   const css = await (
-    await fetch(API, {
+    await fetchWithRetry(API, {
       headers: {
         "User-Agent":
           "Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10_6_8; de-at) AppleWebKit/533.21.1 (KHTML, like Gecko) Version/5.0.5 Safari/533.21.1",
@@ -20,7 +22,7 @@ async function loadGoogleFont(
 
   if (!resource) throw new Error("Failed to download dynamic font");
 
-  const res = await fetch(resource[1]);
+  const res = await fetchWithRetry(resource[1]);
 
   if (!res.ok) {
     throw new Error("Failed to download dynamic font. Status: " + res.status);

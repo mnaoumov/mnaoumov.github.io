@@ -1,4 +1,5 @@
 import curated from "@/data/obsidian-resources.json";
+import { fetchWithRetry } from "./fetch-with-retry";
 import { getOwnerRepos, type GitHubRepo } from "./getProjects";
 import { mapConcurrent } from "./map-concurrent";
 
@@ -122,7 +123,7 @@ async function addDownloadCounts(
 }
 
 async function fetchJson<T>(file: string): Promise<T> {
-  const response = await fetch(`${RELEASES_RAW}/${file}`);
+  const response = await fetchWithRetry(`${RELEASES_RAW}/${file}`);
   if (!response.ok) {
     throw new Error(`${file} answered ${response.status}`);
   }
@@ -143,7 +144,7 @@ function isObsidianRepo(repo: GitHubRepo): boolean {
 }
 
 async function newResource(repo: GitHubRepo): Promise<ObsidianResource> {
-  const response = await fetch(
+  const response = await fetchWithRetry(
     `https://raw.githubusercontent.com/mnaoumov/${repo.name}/${repo.default_branch}/manifest.json`
   );
   if (!response.ok && response.status !== 404) {
