@@ -18,6 +18,7 @@
     "sync": "jiti scripts/sync.ts",
     "sync:posts": "jiti scripts/sync-posts.ts",
     "test:digest": "jiti scripts/read-posts.test.ts",
+    "test:fetch": "jiti scripts/fetch-with-retry.test.ts",
     "test:hooks": "jiti scripts/pre-push.test.ts"
   },
   "overrides": {

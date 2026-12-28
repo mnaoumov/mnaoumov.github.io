@@ -5,6 +5,7 @@ import {
   type ProjectGroup,
 } from "@/constants";
 import { SITE } from "@/config";
+import { fetchWithRetry } from "./fetch-with-retry";
 import { mapConcurrent } from "./map-concurrent";
 
 // The hub collects its own project list: every repo of the owner whose GitHub
@@ -197,7 +198,7 @@ async function fetchRepos(): Promise<GitHubRepo[]> {
 
   const repos: GitHubRepo[] = [];
   for (let page = 1; ; page++) {
-    const response = await fetch(
+    const response = await fetchWithRetry(
       `https://api.github.com/users/${OWNER}/repos?per_page=100&page=${page}`,
       { headers }
     );
@@ -231,7 +232,7 @@ async function fetchNpmDeprecation(
   repoName: string
 ): Promise<string | undefined> {
   for (const packageName of [repoName, `${NPM_SCOPE}/${repoName}`]) {
-    const response = await fetch(
+    const response = await fetchWithRetry(
       `https://registry.npmjs.org/${packageName.replace("/", "%2f")}`
     );
     if (response.status === 404) {
