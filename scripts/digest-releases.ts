@@ -17,9 +17,6 @@ import { readPosts, type Post } from "./helpers/read-posts.ts";
 const OWNER = "mnaoumov";
 const BLOG_DIR = resolve(import.meta.dirname, "..", "src", "data", "blog");
 
-// Repos outside the owner's account whose releases the owner cuts.
-const EXTRA_REPOS = ["dy-sh/obsidian-consistent-attachments-and-links"];
-
 interface GitHubRepo {
   full_name: string;
   name: string;
@@ -54,18 +51,16 @@ async function main(): Promise<void> {
   const { from, to, out } = parseArgs(process.argv.slice(2));
   const headers = makeHeaders();
 
-  const repos = [
-    ...(await fetchOwnerRepos(headers))
-      .filter(
-        repo =>
-          !repo.fork &&
-          !repo.archived &&
-          !repo.private &&
-          repo.name.includes("obsidian")
-      )
-      .map(repo => repo.full_name),
-    ...EXTRA_REPOS,
-  ].sort();
+  const repos = (await fetchOwnerRepos(headers))
+    .filter(
+      repo =>
+        !repo.fork &&
+        !repo.archived &&
+        !repo.private &&
+        repo.name.includes("obsidian")
+    )
+    .map(repo => repo.full_name)
+    .sort();
 
   const releases: Release[] = [];
   for (const repo of repos) {

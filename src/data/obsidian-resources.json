@@ -116,8 +116,8 @@
     "title": "Consistent Attachments and Links",
     "href": "https://github.com/dy-sh/obsidian-consistent-attachments-and-links",
     "group": "plugins",
-    "role": "Maintainer",
-    "description": "Reports every link whose written path does not lead to its target and every misplaced attachment, and repairs names and paths that a platform your vault syncs to would reject."
+    "role": "Contributor",
+    "description": "Keeps attachments next to their notes and links valid."
   },
   {
     "title": "Custom Attachment location",
