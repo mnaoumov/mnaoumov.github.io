@@ -4,6 +4,7 @@
   "exclude": ["dist", "public/pagefind"],
   "compilerOptions": {
     "baseUrl": ".",
+    "erasableSyntaxOnly": true,
     "paths": {
       "@/*": ["./src/*"]
     },

@@ -1,7 +1,7 @@
 import { execSync } from "node:child_process";
 import { writeFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { readPosts, type Post } from "./helpers/read-posts";
+import { readPosts, type Post } from "./helpers/read-posts.ts";
 
 // Collects the releases of every Obsidian repo of the owner published in a
 // range of months, and the blog posts published on this site in them, grouped
