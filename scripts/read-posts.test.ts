@@ -3,7 +3,7 @@ import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
-import { readPosts } from "./helpers/read-posts";
+import { readPosts } from "./helpers/read-posts.ts";
 
 test("reads the tags of a post that has only a tags list", () => {
   assert.deepEqual(readTags("tags:\n  - obsidian\n  - debugging"), [

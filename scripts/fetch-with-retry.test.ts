@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test, type TestContext } from "node:test";
-import { fetchWithRetry } from "../src/utils/fetch-with-retry";
+import { fetchWithRetry } from "../src/utils/fetch-with-retry.ts";
 
 const DATA_URL = "https://example.com/data.json";
 

@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { parse } from "yaml";
-import { resolveTags } from "../../src/utils/resolveTags";
+import { resolveTags } from "../../src/utils/resolveTags.ts";
 
 const SITE_URL = "https://mnaoumov.dev";
 
