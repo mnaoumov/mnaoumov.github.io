@@ -890,12 +890,14 @@ Let's configure **Templater** to create Inbox notes
 >
 > ```markdown
 > ---
-> ctime: 2026-06-29-21-08-54-06:00
-> mtime: 2022-04-29T15:02:19-06:00
-> title: 2026-06-29-21-08-54
-> > > ---
+> created: <% tp.date.now('YYYY-MM-DD-HH-mm-ssZ') %>
+> updated: 2022-04-29-15-02-19-06:00
+> title: <% tp.date.now('YYYY-MM-DD-HH-mm-ss') %>
+> aliases:
+> tags:
+> ---
 >
-> # 2026-06-29-21-08-54
+> # <% tp.date.now('YYYY-MM-DD-HH-mm-ss') %>
 >
 > **<% tp.file.cursor() %>**
 > ```
@@ -1022,9 +1024,9 @@ Here is my exported configuration which you can import from extension options
   "downloadMode": "downloadsApi",
   "emDelimiter": "*",
   "fence": "```",
-  "frontmatter": "---\nctime: {date:YYYY-MM-DD-HH-mm-ssZ}\nmtime: {date:YYYY-MM-DD-HH-mm-ssZ}
-
-title: {date:YYYY-MM-DD-HH-mm-ss} {pageTitle}\naliases: \ntags: [{keywords}]\nsource: {baseURI}\nauthor: {byline}\n---\n\n# {date:YYYY-MM-DD-HH-mm-ss} {pageTitle}\n\n", "headingStyle": "atx", "hr": "---",
+  "frontmatter": "---\ncreated: {date:YYYY-MM-DD-HH-mm-ssZ}\nupdated: {date:YYYY-MM-DD-HH-mm-ssZ}\ntitle: {date:YYYY-MM-DD-HH-mm-ss} {pageTitle}\naliases: \ntags: [{keywords}]\nsource: {baseURI}\nauthor: {byline}\n---\n\n# {date:YYYY-MM-DD-HH-mm-ss} {pageTitle}\n\n",
+  "headingStyle": "atx",
+  "hr": "---",
   "imagePrefix": "!!files/{date:YYYY-MM-DD-HH-mm-ss} {pageTitle}/",
   "imageStyle": "markdown",
   "includeTemplate": true,
