@@ -4,6 +4,9 @@ permissions:
   contents: read
 
 on:
+  push:
+    branches:
+      - main
   pull_request:
     types:
       - opened
@@ -57,5 +60,7 @@ jobs:
       - name: Check formatting
         run: npm run format:check
 
+      # deploy.yml builds every push to main.
       - name: Build
+        if: github.event_name != 'push'
         run: npm run build
