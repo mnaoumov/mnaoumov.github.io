@@ -9,13 +9,13 @@ keyword:
 pubDatetime: 2013-03-08T00:00:00-07:00
 ctime: 2026-04-10T08:03:36-06:00
 mtime: 2026-04-10T18:34:03-06:00
-title: "Kill Bill _W conhost"
+title: "Kill Bill ^W conhost"
 url: https://mnaoumov.wordpress.com/2013/03/09/kill-the-bill-w-conhost/
 disabled rules:
   - yaml-title
 ---
 
-# 2013-03-08 Kill Bill _W conhost
+# 2013-03-08 Kill Bill ^W conhost
 
 Sometimes we can have dozens of **conhost.exe** processes that eating our memory.
 

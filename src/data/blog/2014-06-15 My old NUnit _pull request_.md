@@ -9,13 +9,13 @@ keyword:
 pubDatetime: 2014-06-15T00:00:00-07:00
 ctime: 2026-04-10T08:03:36-06:00
 mtime: 2026-04-10T18:34:03-06:00
-title: "My old NUnit _pull request_"
+title: "My old NUnit \"pull request\""
 url: https://mnaoumov.wordpress.com/2014/06/16/my-old-nunit-pull-request/
 disabled rules:
   - yaml-title
 ---
 
-# 2014-06-15 My old NUnit _pull request_
+# 2014-06-15 My old NUnit "pull request"
 
 Hi folks
 
