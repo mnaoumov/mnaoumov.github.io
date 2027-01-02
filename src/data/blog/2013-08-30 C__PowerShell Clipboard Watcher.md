@@ -10,13 +10,13 @@ keyword:
 pubDatetime: 2013-08-30T00:00:00-07:00
 ctime: 2026-04-10T08:03:36-06:00
 mtime: 2026-04-13T13:06:54-06:00
-title: "C__PowerShell Clipboard Watcher"
+title: "[C#/PowerShell] Clipboard Watcher"
 url: https://mnaoumov.wordpress.com/2013/08/31/cpowershell-clipboard-watcher/
 disabled rules:
   - yaml-title
 ---
 
-# 2013-08-30 C__PowerShell Clipboard Watcher
+# 2013-08-30 [C#/PowerShell] Clipboard Watcher
 
 Recently I [needed](<./2013-08-20 How to reach unreachable or copy files to RDP - Part 2.md>) to implement a clipboard watcher for PowerShell.
 

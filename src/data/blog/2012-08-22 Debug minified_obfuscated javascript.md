@@ -11,13 +11,13 @@ keyword:
 pubDatetime: 2012-08-22T00:00:00-07:00
 ctime: 2026-04-10T08:03:36-06:00
 mtime: 2026-04-13T13:06:53-06:00
-title: "Debug minified_obfuscated javascript"
+title: "Debug minified/obfuscated javascript"
 url: https://mnaoumov.wordpress.com/2012/08/22/debug-minifiedobfuscated-javascript/
 disabled rules:
   - yaml-title
 ---
 
-# 2012-08-22 Debug minified_obfuscated javascript
+# 2012-08-22 Debug minified/obfuscated javascript
 
 How to debug minified/obfuscated javascript without changing sources?
 

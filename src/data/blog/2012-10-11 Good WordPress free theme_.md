@@ -8,13 +8,13 @@ keyword:
 pubDatetime: 2012-10-11T00:00:00-07:00
 ctime: 2026-04-10T08:03:36-06:00
 mtime: 2026-04-10T18:34:02-06:00
-title: "Good WordPress free theme_"
+title: "Good WordPress free theme?"
 url: https://mnaoumov.wordpress.com/2012/10/11/good-wordpress-free-theme/
 disabled rules:
   - yaml-title
 ---
 
-# 2012-10-11 Good WordPress free theme_
+# 2012-10-11 Good WordPress free theme?
 
 I am trying to find the best possible free theme for my WordPress blog.
 

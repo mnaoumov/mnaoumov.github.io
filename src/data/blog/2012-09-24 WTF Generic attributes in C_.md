@@ -8,13 +8,13 @@ keyword:
 pubDatetime: 2012-09-24T00:00:00-07:00
 ctime: 2026-04-10T08:03:36-06:00
 mtime: 2026-04-13T13:06:53-06:00
-title: "WTF Generic attributes in C_"
+title: "[WTF] Generic attributes in C#"
 url: https://mnaoumov.wordpress.com/2012/09/24/wtf-generic-attributes-in-c/
 disabled rules:
   - yaml-title
 ---
 
-# 2012-09-24 WTF Generic attributes in C_
+# 2012-09-24 [WTF] Generic attributes in C#
 
 I have got another WTF just now.
 

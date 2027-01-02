@@ -7,13 +7,13 @@ keyword:
 pubDatetime: 2012-08-29T00:00:00-07:00
 ctime: 2026-04-10T08:03:36-06:00
 mtime: 2026-04-13T13:06:53-06:00
-title: "How to add script to PowerShell 'startup'_"
+title: "How to add script to PowerShell 'startup'?"
 url: https://mnaoumov.wordpress.com/2012/08/29/how-to-add-script-to-powershell-startup/
 disabled rules:
   - yaml-title
 ---
 
-# 2012-08-29 How to add script to PowerShell 'startup'_
+# 2012-08-29 How to add script to PowerShell 'startup'?
 
 I am using for that [PowerShell Profile](http://technet.microsoft.com/en-us/library/ee692764.aspx) scripts.
 

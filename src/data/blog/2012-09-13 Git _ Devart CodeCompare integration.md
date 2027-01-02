@@ -8,13 +8,13 @@ keyword:
 pubDatetime: 2012-09-13T00:00:00-07:00
 ctime: 2026-04-10T08:03:36-06:00
 mtime: 2026-04-13T13:06:53-06:00
-title: "Git _ Devart CodeCompare integration"
+title: "Git & Devart CodeCompare integration"
 url: https://mnaoumov.wordpress.com/2012/09/13/git-devart-codecompare-integration/
 disabled rules:
   - yaml-title
 ---
 
-# 2012-09-13 Git _ Devart CodeCompare integration
+# 2012-09-13 Git & Devart CodeCompare integration
 
 Thanks to [@Daniel](https://twitter.com/DanPTurner)
 

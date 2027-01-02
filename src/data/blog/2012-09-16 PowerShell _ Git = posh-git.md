@@ -8,13 +8,13 @@ keyword:
 pubDatetime: 2012-09-16T00:00:00-07:00
 ctime: 2026-04-10T08:03:36-06:00
 mtime: 2026-04-13T13:06:53-06:00
-title: "PowerShell _ Git = posh-git"
+title: "PowerShell + Git = posh-git"
 url: https://mnaoumov.wordpress.com/2012/09/16/powershell-git-posh-git/
 disabled rules:
   - yaml-title
 ---
 
-# 2012-09-16 PowerShell _ Git = posh-git
+# 2012-09-16 PowerShell + Git = posh-git
 
 We want to have better command completion with Git from console. We are lucky because of the [posh-git](https://github.com/dahlbyk/posh-git)
 
